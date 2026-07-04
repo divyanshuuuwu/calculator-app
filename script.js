@@ -16,7 +16,11 @@ function displaynum(){
     })
 
 }
+function clearDisplay(){    
+        clear.addEventListener("click" , function(){
+                input.value = ""
+        })
+    }
 
-
-
+clearDisplay()
 displaynum()
